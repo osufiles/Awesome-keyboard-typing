@@ -9,6 +9,7 @@
    * Test https://monkeytype.com/
    * Tutorial https://keytopia.org/
    * Practice https://typingmentor.com/lessons/right-hand
+   * Practice https://typeguru.org/
    * Test https://smart-type.com/
    * Test https://keyrace.tooleek.com/en/
    * Test https://fastfingerrace.com/en
