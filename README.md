@@ -12,6 +12,7 @@
    * Test https://smart-type.com/
    * Test https://keyrace.tooleek.com/en/
    * Test https://fastfingerrace.com/en
+   * Practice https://peterkuo.github.io/typing-studio/ - [Typing Studio](https://github.com/peterkuo/typing-studio): free, ad-free, offline single-file touch-typing & language tutor (15 keyboards × 15 UI languages, MIT)
 
 ## Webapp code
    * Test http://www.speedcoder.net/  
