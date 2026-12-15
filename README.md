@@ -18,6 +18,7 @@
    * Tutorial https://typing.io/lessons    
    * Tutorial https://wwwtyro.github.io/keyzen/
    * Practice https://haxxorwpm.0s.is
+   * Practice https://codestroke.dev/learn/code-typing-drills
 
 ## Webapp audio
    * Test http://www.listen-and-write.com/
