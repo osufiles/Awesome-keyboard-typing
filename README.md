@@ -32,6 +32,7 @@
     git pull origin pull/47/head
    ```
    * Game `linux/mac/win` http://www.typefighters.com/download.php
+   * Test `win` https://github.com/Morteza-NW/monkeytype-offline
 
 ## Contribute
 Contriutions are welcome! Create PR or open issues.
