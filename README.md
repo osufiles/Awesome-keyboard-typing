@@ -23,15 +23,7 @@
    * Test http://www.listen-and-write.com/
 
 ## PC
-   * Game `win` https://rogue-sprite.itch.io/hot-type , for `linux` try using https://www.winehq.org/
-   * Test in cli `linux` https://github.com/rr-/10ff , for `windows` https://www.msys2.org/ is working fine
-   * Test in cli `linux` https://github.com/cslarsen/wpm, for `windows` download [this](https://github.com/cslarsen/wpm/pull/47) pull here is [how](https://stackoverflow.com/a/32447576):
-   ```console
-    git clone https://github.com/cslarsen/wpm
-    cd wpm
-    git pull origin pull/47/head
-   ```
-   * Game `linux/mac/win` http://www.typefighters.com/download.php
-
+   * None yet
 ## Contribute
-Contriutions are welcome! Create PR or open issues.
+Contributions are welcome! They go through this forum:
+https://github.com/osufiles/Awesome-keyboard-typing/issues/22
